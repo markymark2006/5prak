@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<memory>
+  <cell address="400">5</cell>
+  <cell address="401">12</cell>
+  <cell address="402">33</cell>
+  <cell address="403">0</cell>
+  <cell address="404">7</cell>
+  <cell address="405">1</cell>
+  <cell address="406">99</cell>
+  <cell address="407">42</cell>
+</memory>
